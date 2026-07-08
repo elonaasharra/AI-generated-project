@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Greenleaf Pharmacy — Your neighborhood health partner</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,500&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ===== NAVBAR ===== -->
+<header class="navbar" id="navbar">
+  <div class="nav-inner">
+    <a href="#home" class="brand">
+      <span class="brand-mark">
+        <svg viewBox="0 0 24 24" width="22" height="22" fill="none">
+          <path d="M10 3H14V10H21V14H14V21H10V14H3V10H10V3Z" fill="currentColor"/>
+        </svg>
+      </span>
+      Greenleaf<span class="brand-thin">Pharmacy</span>
+    </a>
+
+    <nav class="nav-links" id="nav-links">
+      <a href="#home" class="nav-link">Home</a>
+      <a href="#services" class="nav-link">Services</a>
+      <a href="#products" class="nav-link">Products</a>
+      <a href="#about" class="nav-link">Why us</a>
+      <a href="#contact" class="nav-link">Visit</a>
+    </nav>
+
+    <div class="nav-actions">
+      <a href="#contact" class="btn btn-primary btn-sm">Find a store</a>
+      <button class="menu-toggle" id="menu-toggle" aria-label="Toggle menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<!-- ===== HERO ===== -->
+<section class="hero" id="home">
+  <div class="hero-inner">
+    <div class="hero-copy" data-reveal>
+      <span class="tag-label">RX · SINCE 1998</span>
+      <h1>Care that reads<br> the fine print<br><em>so you don't have to.</em></h1>
+      <p class="hero-sub">Prescriptions filled right, questions answered honestly, and a pharmacist who actually remembers your name. Greenleaf is the pharmacy your neighborhood trusts.</p>
+      <div class="hero-actions">
+        <a href="#contact" class="btn btn-primary">Transfer a prescription</a>
+        <a href="#services" class="btn btn-ghost">See what we offer</a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat">
+          <strong>25+</strong>
+          <span>Years serving the block</span>
+        </div>
+        <div class="stat">
+          <strong>4.9★</strong>
+          <span>From 2,100 neighbors</span>
+        </div>
+        <div class="stat">
+          <strong>&lt;15min</strong>
+          <span>Average wait time</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="hero-visual" data-reveal>
+      <div class="label-card label-card-main">
+        <div class="label-row">
+          <span class="label-eyebrow">TODAY'S HOURS</span>
+          <span class="dot dot-live"></span>
+        </div>
+        <p class="label-big">8:00 – 21:00</p>
+        <p class="label-small">Pharmacist on site until close</p>
+      </div>
+      <div class="capsule capsule-1"></div>
+      <div class="capsule capsule-2"></div>
+      <div class="label-card label-card-float">
+        <span class="label-eyebrow">REFILL STATUS</span>
+        <p class="label-small">Amoxicillin — Ready for pickup</p>
+      </div>
+      <div class="cross-mark" aria-hidden="true">
+        <svg viewBox="0 0 24 24" width="120" height="120" fill="none">
+          <path d="M10 3H14V10H21V14H14V21H10V14H3V10H10V3Z" fill="currentColor"/>
+        </svg>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== SERVICES ===== -->
+<section class="services" id="services">
+  <div class="section-inner">
+    <span class="tag-label">SERVICES</span>
+    <h2>Everything a pharmacy should do, done well</h2>
+    <p class="section-sub">No jargon, no upselling — just the essentials, handled carefully.</p>
+
+    <div class="service-grid">
+      <div class="service-card" data-reveal>
+        <div class="service-icon">℞</div>
+        <h3>Prescription filling</h3>
+        <p>Drop off, upload, or transfer from another pharmacy. Most orders are ready same-day.</p>
+      </div>
+      <div class="service-card" data-reveal>
+        <div class="service-icon">♡</div>
+        <h3>Free consultations</h3>
+        <p>Sit down with a licensed pharmacist about interactions, side effects, or dosage questions.</p>
+      </div>
+      <div class="service-card" data-reveal>
+        <div class="service-icon">⌂</div>
+        <h3>Home delivery</h3>
+        <p>Same-day delivery within 5 miles, free on orders over $25.</p>
+      </div>
+      <div class="service-card" data-reveal>
+        <div class="service-icon">✓</div>
+        <h3>Vaccinations</h3>
+        <p>Flu, shingles, and travel vaccines — walk in, no appointment necessary.</p>
+      </div>
+      <div class="service-card" data-reveal>
+        <div class="service-icon">◐</div>
+        <h3>Health screenings</h3>
+        <p>Blood pressure, glucose, and cholesterol checks in a private consult room.</p>
+      </div>
+      <div class="service-card" data-reveal>
+        <div class="service-icon">⟳</div>
+        <h3>Auto-refill</h3>
+        <p>Set it once — we'll text you before every refill is ready.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== PRODUCTS ===== -->
+<section class="products" id="products">
+  <div class="section-inner">
+    <span class="tag-label">ON THE SHELF</span>
+    <h2>Popular categories</h2>
+    <p class="section-sub">Browse what neighbors pick up most.</p>
+
+    <div class="product-grid">
+      <div class="product-card" data-reveal>
+        <div class="product-thumb thumb-1"></div>
+        <span class="product-tag">OTC</span>
+        <h3>Cold &amp; Flu</h3>
+        <p>Relief for every symptom, day or night.</p>
+      </div>
+      <div class="product-card" data-reveal>
+        <div class="product-thumb thumb-2"></div>
+        <span class="product-tag">DAILY</span>
+        <h3>Vitamins &amp; Supplements</h3>
+        <p>Trusted brands, pharmacist-recommended.</p>
+      </div>
+      <div class="product-card" data-reveal>
+        <div class="product-thumb thumb-3"></div>
+        <span class="product-tag">CARE</span>
+        <h3>Skincare</h3>
+        <p>Gentle formulas for sensitive skin.</p>
+      </div>
+      <div class="product-card" data-reveal>
+        <div class="product-thumb thumb-4"></div>
+        <span class="product-tag">FAMILY</span>
+        <h3>Baby &amp; Child</h3>
+        <p>Everything for the youngest patients.</p>
+      </div>
+      <div class="product-card" data-reveal>
+        <div class="product-thumb thumb-5"></div>
+        <span class="product-tag">HOME</span>
+        <h3>First Aid</h3>
+        <p>Bandages, antiseptics, and essentials.</p>
+      </div>
+      <div class="product-card" data-reveal>
+        <div class="product-thumb thumb-6"></div>
+        <span class="product-tag">WELLNESS</span>
+        <h3>Sleep &amp; Recovery</h3>
+        <p>For rest that actually restores.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== ABOUT / TRUST ===== -->
+<section class="about" id="about">
+  <div class="section-inner about-inner">
+    <div class="about-copy" data-reveal>
+      <span class="tag-label">WHY GREENLEAF</span>
+      <h2>Run by pharmacists, not a call center.</h2>
+      <p class="section-sub">We're independently owned, which means the person filling your prescription is the same person you'll see next time — and the time after that.</p>
+
+      <div class="trust-list">
+        <div class="trust-item">
+          <span class="trust-check">✓</span>
+          <div>
+            <h4>Licensed &amp; insured</h4>
+            <p>State-certified pharmacists on every shift.</p>
+          </div>
+        </div>
+        <div class="trust-item">
+          <span class="trust-check">✓</span>
+          <div>
+            <h4>Most insurance accepted</h4>
+            <p>We'll check your coverage before you commit.</p>
+          </div>
+        </div>
+        <div class="trust-item">
+          <span class="trust-check">✓</span>
+          <div>
+            <h4>Price match guarantee</h4>
+            <p>Found it cheaper elsewhere? We'll match it.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="about-quote" data-reveal>
+      <p>"They caught a drug interaction my last pharmacy missed. I switched that week and never looked back."</p>
+      <span>— Marta D., patient since 2019</span>
+    </div>
+  </div>
+</section>
+
+<!-- ===== CONTACT ===== -->
+<section class="contact" id="contact">
+  <div class="section-inner contact-inner">
+    <div class="contact-info" data-reveal>
+      <span class="tag-label">VISIT US</span>
+      <h2>Stop by, call, or send a note.</h2>
+      <div class="info-row">
+        <strong>Address</strong>
+        <p>128 Willow Street, Riverside</p>
+      </div>
+      <div class="info-row">
+        <strong>Hours</strong>
+        <p>Mon–Sat: 8:00–21:00 · Sun: 9:00–18:00</p>
+      </div>
+      <div class="info-row">
+        <strong>Phone</strong>
+        <p>(555) 214-0192</p>
+      </div>
+    </div>
+
+    <form class="contact-form" data-reveal onsubmit="return false;">
+      <label>
+        Name
+        <input type="text" placeholder="Your full name">
+      </label>
+      <label>
+        Email
+        <input type="email" placeholder="you@example.com">
+      </label>
+      <label>
+        Message
+        <textarea rows="4" placeholder="How can we help?"></textarea>
+      </label>
+      <button type="submit" class="btn btn-primary btn-full">Send message</button>
+    </form>
+  </div>
+</section>
+
+<!-- ===== FOOTER ===== -->
+<footer class="footer">
+  <div class="section-inner footer-inner">
+    <div class="footer-brand">
+      <a href="#home" class="brand">
+        <span class="brand-mark">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none">
+            <path d="M10 3H14V10H21V14H14V21H10V14H3V10H10V3Z" fill="currentColor"/>
+          </svg>
+        </span>
+        Greenleaf<span class="brand-thin">Pharmacy</span>
+      </a>
+      <p>Your neighborhood health partner since 1998.</p>
+    </div>
+
+    <div class="footer-links">
+      <div>
+        <h5>Explore</h5>
+        <a href="#services">Services</a>
+        <a href="#products">Products</a>
+        <a href="#about">Why us</a>
+      </div>
+      <div>
+        <h5>Follow</h5>
+        <a href="#">Instagram</a>
+        <a href="#">Facebook</a>
+        <a href="#">Twitter</a>
+      </div>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>© 2026 Greenleaf Pharmacy. All rights reserved.</span>
+  </div>
+</footer>
+
+<button class="back-to-top" id="back-to-top" aria-label="Back to top">↑</button>
+
+<script src="script.js"></script>
+</body>
+</html>
