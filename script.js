@@ -64,3 +64,107 @@ window.addEventListener('scroll', () => {
     navbar.style.boxShadow = 'none';
   }
 });
+
+
+// =========================================
+// AI CHATBOT
+// =========================================
+
+const chatbotToggle = document.getElementById("chatbot-toggle");
+const chatbotWindow = document.getElementById("chatbot-window");
+const chatbotClose = document.getElementById("chatbot-close");
+
+const chatbotInput = document.getElementById("chatbot-input");
+const chatbotSend = document.getElementById("chatbot-send");
+const chatbotMessages = document.getElementById("chatbot-messages");
+
+
+chatbotToggle.addEventListener("click", () => {
+  chatbotWindow.classList.add("open");
+});
+
+
+chatbotClose.addEventListener("click", () => {
+  chatbotWindow.classList.remove("open");
+});
+
+
+async function sendMessage() {
+  const message = chatbotInput.value.trim();
+
+  if (!message) return;
+
+
+  // Shfaq mesazhin e user-it
+  chatbotMessages.innerHTML += `
+    <div class="user-message">
+      ${message}
+    </div>
+  `;
+
+  chatbotInput.value = "";
+
+
+  // Mesazh pritjeje
+  chatbotMessages.innerHTML += `
+    <div class="bot-message">
+      Typing...
+    </div>
+  `;
+
+
+  chatbotMessages.scrollTop = chatbotMessages.scrollHeight;
+
+
+  try {
+    const response = await fetch("/api/chat", {
+      method: "POST",
+      headers: {
+        "Content-Type": "application/json"
+      },
+      body: JSON.stringify({
+        message: message
+      })
+    });
+
+
+    const data = await response.json();
+
+
+    // heq "Typing..."
+    chatbotMessages.lastElementChild.remove();
+
+
+    chatbotMessages.innerHTML += `
+      <div class="bot-message">
+        ${data.reply}
+      </div>
+    `;
+
+
+  } catch (error) {
+
+    chatbotMessages.lastElementChild.remove();
+
+    chatbotMessages.innerHTML += `
+      <div class="bot-message">
+        Sorry, something went wrong.
+      </div>
+    `;
+
+    console.error(error);
+  }
+
+
+  chatbotMessages.scrollTop = chatbotMessages.scrollHeight;
+}
+
+
+chatbotSend.addEventListener("click", sendMessage);
+
+
+chatbotInput.addEventListener("keypress", (e) => {
+  if (e.key === "Enter") {
+    sendMessage();
+  }
+});
